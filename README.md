@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0033-search-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0278-first-bad-version) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -353,4 +354,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/1143-longest-common-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
