@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0451-sort-characters-by-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/1796-second-largest-digit-in-a-string) |
 ## Matrix
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0451-sort-characters-by-frequency) |
 | [1143-longest-common-subsequence](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/1143-longest-common-subsequence) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/1796-second-largest-digit-in-a-string) |
 ## Depth-First Search
 |  |
 | ------- |
